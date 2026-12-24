@@ -4,15 +4,16 @@ description: Use Rainbrand to onboard and edit brands and get brand context for 
 license: MIT
 metadata:
   author: Rainbrand
-  version: "1.1.15"
+  version: "1.1.16"
   url: https://docs.rainbrand.com/mcp/getting-started
 ---
 
 # Use Rainbrand
 
-Rainbrand is the brand layer for agents. It maintains a brand's identity,
-guidance, and assets as shared context that agents and products can use and
-update. A Brand Skill is the versioned context for one brand.
+Rainbrand is brand infrastructure for teams and their agents. It maintains a
+brand's identity, guidance, and assets as shared context that agents and
+products can use and update. A Brand Skill is the versioned context for one
+brand.
 
 This installable Skill provides general operating guidance. It does not connect
 Rainbrand, authenticate an account, or install a customer's Brand Skill.

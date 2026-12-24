@@ -4,7 +4,7 @@
     "name": "Rainbrand",
     "url": "https://www.rainbrand.com/"
   },
-  "description": "Rainbrand is the brand layer for agents. It maintains shared brand context that Claude can retrieve, apply, and update as the brand evolves.",
+  "description": "Rainbrand is brand infrastructure for teams and their agents. It maintains shared brand context that Claude can retrieve, apply, and update as the brand evolves.",
   "plugins": [
     {
       "name": "rainbrand",

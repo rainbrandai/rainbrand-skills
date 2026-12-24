@@ -1,7 +1,7 @@
 # Rainbrand in Gemini CLI
 
-Rainbrand is the brand layer for agents. This extension includes the Rainbrand
-Skill and a connection to Rainbrand's hosted MCP server.
+Rainbrand is brand infrastructure for teams and their agents. This extension
+includes the Rainbrand Skill and a connection to Rainbrand's hosted MCP server.
 
 Install the extension:
 

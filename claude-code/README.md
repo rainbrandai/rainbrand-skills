@@ -2,8 +2,9 @@
 
 # Rainbrand
 
-Rainbrand is the brand layer for agents. It turns a brand's identity, guidance,
-and assets into shared context that agents and products can use and update.
+Rainbrand is brand infrastructure for teams and their agents. It turns a brand's
+identity, guidance, and assets into shared context that agents and products can
+use and update.
 
 Connect Rainbrand to give Claude, Codex, ChatGPT, and Cursor access to your
 brand context and the Rainbrand tools available to your account.

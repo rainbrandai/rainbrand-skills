@@ -4,15 +4,16 @@ description: Use Bloom to onboard and edit brands, get brand context for a task,
 license: MIT
 metadata:
   author: Bloom
-  version: "1.1.10"
+  version: "1.1.11"
   url: https://docs.trybloom.ai/mcp/getting-started
 ---
 
 # Use Bloom
 
-Bloom is the brand layer for agents. It maintains a brand's identity,
-guidance, and assets as shared context that agents and products can use and
-update. A Brand Skill is the versioned context for one brand.
+Bloom is brand infrastructure for teams and their agents. It maintains a
+brand's identity, guidance, and assets as shared context that agents and
+products can use and update. A Brand Skill is the versioned context for one
+brand.
 
 This installable Skill provides general operating guidance. It does not connect
 Bloom, authenticate an account, or install a customer's Brand Skill.
