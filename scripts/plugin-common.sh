@@ -264,7 +264,6 @@ validate_plugin_sources() {
     -f "$repo_root/scripts/validate-manifests.awk" "$repo_root/$mcp_file"
   if [[ "$provider" == cursor ]]; then
     awk -v kind=cursor-archive -v expected_name="$skill_name" -v expected_version="$skill_version" \
-      -v expected_description="$skill_description" \
       -f "$repo_root/scripts/validate-manifests.awk" "$repo_root/.cursor-plugin/archive-plugin.json"
   fi
 }

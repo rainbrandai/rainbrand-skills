@@ -1,6 +1,7 @@
 {
   "shared": {
     "displayName": "Rainbrand",
+    "description": "Rainbrand is brand infrastructure for teams and their agents. It maintains shared brand context that your agents can retrieve, apply, and update as the brand evolves.",
     "homepage": "https://www.rainbrand.com/",
     "repository": "https://github.com/rainbrandai/rainbrand-skills",
     "supportUrl": "https://www.rainbrand.com/faq/",

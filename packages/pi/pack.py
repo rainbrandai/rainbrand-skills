@@ -20,7 +20,8 @@ def pack(destination):
     skill = renderer['read_skill_metadata']()
     config = renderer['read_json'](ROOT / 'plugin-config.json')['mcp']
     manifest = renderer['read_json'](PACKAGE / 'package.template.json')
-    manifest.update({key: skill[key] for key in ('version', 'description', 'author', 'license')})
+    manifest.update({key: skill[key] for key in ('version', 'author', 'license')})
+    manifest['description'] = renderer['read_json'](ROOT / 'plugin-copy.json')['shared']['description']
     expected = {
         'package.json': renderer['render'](manifest).encode('utf-8'),
         'mcp.json': renderer['render']({
