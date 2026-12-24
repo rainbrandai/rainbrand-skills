@@ -147,6 +147,8 @@ class PackageValidationTests(unittest.TestCase):
         interface = self.plugin_copy['codex']['interface']
         review = self.plugin_copy['codex']['review']
         prose = [
+            self.plugin_copy['shared']['description'],
+            self.plugin_copy['gemini']['description'],
             self.plugin_copy['claude']['description'],
             self.plugin_copy['claude']['directorySkillDescription'],
             interface['shortDescription'], interface['longDescription'],
@@ -177,10 +179,11 @@ class PackageValidationTests(unittest.TestCase):
         self.run_renderer('--write')
         for provider, spec in PLUGIN_SPECS.items():
             manifest = json.loads((self.root / spec['manifest']).read_text())
-            expected = (
-                self.plugin_copy['claude']['description']
-                if provider == 'claude' else replacement
-            )
+            expected = {
+                'codex': replacement,
+                'claude': self.plugin_copy['claude']['description'],
+                'cursor': self.plugin_copy['shared']['description'],
+            }[provider]
             self.assertEqual(manifest['description'], expected)
 
     def test_mcp_outputs_share_one_endpoint_source(self):
@@ -323,8 +326,9 @@ class PackageValidationTests(unittest.TestCase):
         self.run_script('validate-portable-plugin.sh')
         manifest = json.loads((self.root / 'plugin.json').read_text())
         codex = self.manifests['codex']
-        for key in ('name', 'version', 'description', 'author', 'homepage', 'repository', 'license'):
+        for key in ('name', 'version', 'author', 'homepage', 'repository', 'license'):
             self.assertEqual(manifest[key], codex[key])
+        self.assertEqual(manifest['description'], self.plugin_copy['shared']['description'])
         self.assertEqual(manifest['extensions']['com.openai'], {
             'interface': codex['interface'], **codex['extensions']['com.openai'],
         })
@@ -673,9 +677,9 @@ class PackageValidationTests(unittest.TestCase):
         description = description.split(': ', 1)[1]
         self.assertIn('images, videos, and audio', description)
         self.assertNotIn('SVG', description)
-        for provider in ('codex', 'cursor'):
-            with self.subTest(provider=provider):
-                self.assertEqual(self.manifests[provider]['description'], description)
+        self.assertEqual(self.manifests['codex']['description'], description)
+        self.assertEqual(
+            self.manifests['cursor']['description'], self.plugin_copy['shared']['description'])
         claude_description = self.manifests['claude']['description']
         self.assertEqual(claude_description, self.plugin_copy['claude']['description'])
         self.assertNotIn('generat', claude_description.lower())

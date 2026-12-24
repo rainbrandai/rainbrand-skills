@@ -26,7 +26,7 @@ class PiPackageTests(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name) / 'repo'
         for name in ('packages/pi', 'scripts/render-plugin-manifests.py',
-                     'skills/rainbrand/SKILL.md', 'plugin-config.json', 'LICENSE'):
+                     'skills/rainbrand/SKILL.md', 'plugin-config.json', 'plugin-copy.json', 'LICENSE'):
             source = ROOT / name
             target = self.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -56,8 +56,10 @@ class PiPackageTests(unittest.TestCase):
         manifest = json.loads(contents['package/package.json'])
         metadata = self.builder.runpy.run_path(str(self.root / 'scripts/render-plugin-manifests.py'))
         skill = metadata['read_skill_metadata']()
-        for field in ('version', 'description', 'author', 'license'):
+        for field in ('version', 'author', 'license'):
             self.assertEqual(manifest[field], skill[field])
+        listing = json.loads((self.root / 'plugin-copy.json').read_text())['shared']
+        self.assertEqual(manifest['description'], listing['description'])
         self.assertIn('pi-package', manifest['keywords'])
         self.assertEqual(manifest['pi'], {
             'extensions': ['./extension.js'], 'skills': ['./skills/rainbrand/SKILL.md'],

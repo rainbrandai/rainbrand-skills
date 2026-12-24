@@ -12,6 +12,9 @@ lives in `README.md`.
   its unchanged bytes to `bloom/SKILL.md` in `bloom.skill.zip`.
 - `plugin-copy.json` owns provider listing, review, and publication copy,
   including the Skill description used only in Anthropic's directory folder.
+  `shared.description` is what people read in the Cursor, Pi and portable
+  listings. Codex's `shortDescription` has its own text because OpenAI's public
+  directory [allows 30 characters](https://developers.openai.com/plugins/deploy/submission-errors).
 - `plugin-config.json` owns the Rainbrand MCP server name and endpoint, plus
   the brand-only endpoint used only in Anthropic's directory folder.
 
@@ -120,8 +123,8 @@ to the five release assets.
 ## Gemini CLI extension
 
 The renderer generates root `gemini-extension.json` using the Skill's name and
-version, the existing short listing description in `plugin-copy.json`, and the
-MCP endpoint in `plugin-config.json`. Gemini CLI discovers the existing
+version, the `gemini` description in `plugin-copy.json`, and the MCP endpoint in
+`plugin-config.json`. Gemini CLI discovers the existing
 `skills/rainbrand/SKILL.md` through the extension's `skills/` directory. There
 is no separate Skill copy or Gemini ZIP. Installation and OAuth steps are in
 [the Gemini CLI guide](docs/gemini-cli.md).
@@ -154,8 +157,8 @@ organization is `rainbrand-ai`. GitHub sources remain under
 `rainbrandai/rainbrand-skills`.
 
 The wrapper reuses the canonical renderer's metadata parser to populate the
-version, description, author, and license directly from
-`skills/rainbrand/SKILL.md`. It renders Pi's URL-only MCP configuration from
+version, author, and license directly from `skills/rainbrand/SKILL.md`, and takes
+the description from `plugin-copy.json`. It renders Pi's URL-only MCP configuration from
 `plugin-config.json`. Version changes take effect on the next pack.
 
 Each invocation creates an isolated temporary package directory, copies the

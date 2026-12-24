@@ -1,6 +1,7 @@
 {
   "shared": {
     "displayName": "Rainbrand",
+    "description": "Rainbrand is brand infrastructure for teams and their agents. It maintains shared brand context that your agents can retrieve, apply, and update as the brand evolves.",
     "homepage": "https://www.rainbrand.com/",
     "repository": "https://github.com/rainbrandai/rainbrand-skills",
     "supportUrl": "https://www.rainbrand.com/faq/",
@@ -8,7 +9,7 @@
     "termsOfServiceUrl": "https://www.rainbrand.com/terms/"
   },
   "claude": {
-    "description": "Rainbrand is the brand layer for agents. It maintains shared brand context that Claude can retrieve, apply, and update as the brand evolves.",
+    "description": "Rainbrand is brand infrastructure for teams and their agents. It maintains shared brand context that Claude can retrieve, apply, and update as the brand evolves.",
     "directorySkillDescription": "Use Rainbrand to onboard and edit brands and get brand context for a task."
   },
   "codex": {
@@ -19,8 +20,8 @@
       "creative"
     ],
     "interface": {
-      "shortDescription": "The brand layer for agents.",
-      "longDescription": "Rainbrand is the brand layer for agents. It maintains a brand's identity, guidance, and assets as shared context that agents and products can use and update as the brand evolves.\n\nConnect your Rainbrand account to onboard or edit brands and get the context relevant to your work.",
+      "shortDescription": "Brand infrastructure for teams",
+      "longDescription": "Rainbrand is brand infrastructure for teams and their agents. It maintains a brand's identity, guidance, and assets as shared context that agents and products can use and update as the brand evolves.\n\nConnect your Rainbrand account to onboard or edit brands and get the context relevant to your work.",
       "category": "Creativity",
       "capabilities": [
         "Shared brand context",
@@ -88,6 +89,9 @@
     "publication": {
       "release_notes": "Refines the plugin listing around shared brand context, brand onboarding, and updates."
     }
+  },
+  "gemini": {
+    "description": "Brand infrastructure for teams and their agents."
   },
   "cursor": {
     "minimumVersion": "3.13.0",

@@ -5,6 +5,15 @@ Notable changes to the Rainbrand Skill and Agent Plugin. This project follows
 
 ## [Unreleased]
 
+## [1.1.16] - 2026-12-24
+
+### Changed
+
+- Describe Rainbrand as brand infrastructure for teams and their agents in the Skill, plugin listings, README and Gemini CLI guide, replacing a retired tagline. The Skill's operating guidance is unchanged.
+- Give the Cursor, Pi and portable listings their own description of Rainbrand instead of the Skill's instruction to agents, and Gemini CLI the full tagline.
+- Make the same wording change in the independent `bloom.skill.zip` compatibility download, now version 1.1.11.
+- Update package versions and rebuild the archives.
+
 ## [1.1.15] - 2026-11-18
 
 ### Changed

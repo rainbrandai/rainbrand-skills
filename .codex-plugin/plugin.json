@@ -1,6 +1,6 @@
 {
   "name": "rainbrand",
-  "version": "1.1.15",
+  "version": "1.1.16",
   "description": "Use Rainbrand to onboard and edit brands, get brand context for a task, and generate images, videos, and audio.",
   "author": {
     "name": "Rainbrand",
@@ -19,8 +19,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Rainbrand",
-    "shortDescription": "The brand layer for agents.",
-    "longDescription": "Rainbrand is the brand layer for agents. It maintains a brand's identity, guidance, and assets as shared context that agents and products can use and update as the brand evolves.\n\nConnect your Rainbrand account to onboard or edit brands and get the context relevant to your work.",
+    "shortDescription": "Brand infrastructure for teams",
+    "longDescription": "Rainbrand is brand infrastructure for teams and their agents. It maintains a brand's identity, guidance, and assets as shared context that agents and products can use and update as the brand evolves.\n\nConnect your Rainbrand account to onboard or edit brands and get the context relevant to your work.",
     "developerName": "Rainbrand",
     "category": "Creativity",
     "capabilities": [

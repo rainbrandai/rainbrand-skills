@@ -168,7 +168,7 @@ def build_outputs():
         'displayName': shared['displayName'],
         'version': skill['version'],
         'minClientVersions': {'cursor': cursor['minimumVersion']},
-        'description': skill['description'],
+        'description': shared['description'],
         'author': {'name': skill['author']},
         **repository_fields,
         'logo': 'assets/rainbrand-logo.png',
@@ -202,6 +202,7 @@ def build_outputs():
     portable_manifest = {
         '$schema': 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json',
         **identity,
+        'description': shared['description'],
         'author': author,
         **repository_fields,
         'keywords': codex['keywords'],
@@ -230,7 +231,7 @@ def build_outputs():
     gemini_manifest = {
         'name': skill['name'],
         'version': skill['version'],
-        'description': interface_copy['shortDescription'],
+        'description': copy['gemini']['description'],
         'mcpServers': {
             mcp['name']: {
                 'httpUrl': mcp['endpoint'],
