@@ -120,8 +120,8 @@ to the five release assets.
 ## Gemini CLI extension
 
 The renderer generates root `gemini-extension.json` using the Skill's name and
-version, the existing short listing description in `plugin-copy.json`, and the
-MCP endpoint in `plugin-config.json`. Gemini CLI discovers the existing
+version, the `gemini` description in `plugin-copy.json`, and the MCP endpoint in
+`plugin-config.json`. Gemini CLI discovers the existing
 `skills/rainbrand/SKILL.md` through the extension's `skills/` directory. There
 is no separate Skill copy or Gemini ZIP. Installation and OAuth steps are in
 [the Gemini CLI guide](docs/gemini-cli.md).

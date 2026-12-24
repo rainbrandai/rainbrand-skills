@@ -89,6 +89,9 @@
       "release_notes": "Refines the plugin listing around shared brand context, brand onboarding, and updates."
     }
   },
+  "gemini": {
+    "description": "Brand infrastructure for teams and their agents."
+  },
   "cursor": {
     "minimumVersion": "3.13.0",
     "keywords": [

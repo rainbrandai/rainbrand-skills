@@ -230,7 +230,7 @@ def build_outputs():
     gemini_manifest = {
         'name': skill['name'],
         'version': skill['version'],
-        'description': interface_copy['shortDescription'],
+        'description': copy['gemini']['description'],
         'mcpServers': {
             mcp['name']: {
                 'httpUrl': mcp['endpoint'],
